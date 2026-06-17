@@ -141,6 +141,10 @@ h2{ font-size:clamp(30px,5vw,54px); line-height:1.08; font-weight:800; letter-sp
 .closing{ text-align:center; }
 .closing .thanks{ font-size:clamp(40px,8vw,80px); font-weight:800; letter-spacing:-.02em; }
 .closing .sign{ margin-top:16px; color:var(--ink-dim); font-size:16px; letter-spacing:.05em; }
+.closing .qr{ margin-top:38px; display:flex; flex-direction:column; align-items:center; gap:14px; }
+.closing .qr img{ width:208px; height:208px; border-radius:20px; background:#fff; padding:14px; box-shadow:0 0 0 1px rgba(0,234,255,.4), 0 0 60px -12px rgba(0,234,255,.6); }
+.closing .qr-cap{ font-size:15px; color:var(--ink-soft); letter-spacing:.03em; max-width:32ch; text-align:center; }
+.closing .qr-cap b{ color:var(--neon-soft); font-weight:600; }
 
 /* ---------- lightbox ---------- */
 .lb{ position:fixed; inset:0; z-index:100; background:rgba(5,7,10,.94); display:none; }
@@ -556,6 +560,10 @@ h2{ font-size:clamp(30px,5vw,54px); line-height:1.08; font-weight:800; letter-sp
     <div class="wrap">
       <div class="thanks reveal">Спасибо</div>
       <div class="sign reveal">Опалинский Денис · аджайл-коуч</div>
+      <div class="qr reveal">
+        <img src="QR.jpg" alt="QR-код с контактами Дениса Опалинского">
+        <span class="qr-cap">Наведите камеру — <b>моя визитка с контактами</b></span>
+      </div>
     </div>
   </section>
 
